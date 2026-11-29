@@ -40,16 +40,16 @@ Primary Domains:
 
 <!-- DYNAMIC-STATS:START -->
 <p align="center">
-  <img src="https://img.shields.io/badge/%E2%9A%A1%20CURRENT%20STATUS-%E2%98%81%EF%B8%8F%20Recharging-7c83fd?style=for-the-badge&labelColor=161b22" alt="Current Status" />
+  <img src="https://img.shields.io/badge/%E2%9A%A1%20CURRENT%20STATUS-%F0%9F%8C%B1%20Growing-00e676?style=for-the-badge&labelColor=161b22" alt="Current Status" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/%23%20TAGLINE-%E2%80%9C%20The%20best%20architectures%20are%20designed%20on%20rest%20days.%20%E2%80%9D-ffffff?style=for-the-badge&labelColor=161b22" alt="Tagline: The best architectures are designed on rest days." />
+  <img src="https://img.shields.io/badge/%23%20TAGLINE-%E2%80%9C%20Late%20night%20commits%20hit%20different.%20%E2%80%9D-ffffff?style=for-the-badge&labelColor=161b22" alt="Tagline: Late night commits hit different." />
 </p>
 
 <!-- Themed gradient divider with tier-specific effect -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:0a0a1a,50:7c83fd,100:00d2c8&height=4&section=header&animation=fadeIn" width="70%" alt="" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00e676,100:69f0ae&height=3&section=header&animation=fadeIn" width="70%" alt="" />
 </p>
 
 <!-- Streak Stats - Dynamically Themed -->
@@ -64,15 +64,15 @@ Primary Domains:
 
 <!-- Themed gradient divider with tier-specific effect -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:0a0a1a,50:7c83fd,100:00d2c8&height=4&section=header&animation=fadeIn" width="70%" alt="" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00e676,100:69f0ae&height=3&section=header&animation=fadeIn" width="70%" alt="" />
 </p>
 
 <p align="center">
-  <sub>🎨 <i>Sunday — recharging 🔋 | Powered by GitHub Actions</i></sub>
+  <sub>🎨 <i>Stats theme updates dynamically based on current streak | Powered by GitHub Actions</i></sub>
 </p>
 
 <p align="center">
-  <sub><code>Last refresh: 29 Nov 2026, 01:55 IST</code></sub>
+  <sub><code>Last refresh: 30 Nov 2026, 02:15 IST</code></sub>
 </p>
 <!-- DYNAMIC-STATS:END -->
 
@@ -290,7 +290,7 @@ deployment          = ["Render", "Railway", "Self-Hosted VPS"]
 > 🔄 **GitHub Activity Feed:** _Recent public events from GitHub, auto-synced every ~6h via GitHub Actions._
 
 <!-- RECENT-ACTIVITY:START -->
-- `hitek-icmr-db-osint` — watch (11d ago)
+- `hitek-icmr-db-osint` — watch (12d ago)
 <!-- RECENT-ACTIVITY:END -->
 
 </details>
