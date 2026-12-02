@@ -2,21 +2,21 @@
   "phantom_mail": {
     "status": "up",
     "fail_count": 0,
-    "elapsed": 0.22
+    "elapsed": 0.21
   },
   "phantom_id": {
     "status": "up",
     "fail_count": 0,
-    "elapsed": 0.19
+    "elapsed": 0.13
   },
   "phantom_vault": {
     "status": "up",
     "fail_count": 0,
-    "elapsed": 0.32
+    "elapsed": 0.29
   },
   "portfolio": {
     "status": "up",
     "fail_count": 0,
-    "elapsed": 0.3
+    "elapsed": 0.13
   }
 }

@@ -1,9 +1,5 @@
 [
   {
-    "contributionCount": 7,
-    "date": "2026-11-01"
-  },
-  {
     "contributionCount": 0,
     "date": "2026-11-02"
   },
@@ -122,5 +118,9 @@
   {
     "contributionCount": 0,
     "date": "2026-12-01"
+  },
+  {
+    "contributionCount": 0,
+    "date": "2026-12-02"
   }
 ]
