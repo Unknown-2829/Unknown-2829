@@ -40,11 +40,11 @@ Primary Domains:
 
 <!-- DYNAMIC-STATS:START -->
 <p align="center">
-  <img src="https://img.shields.io/badge/%E2%9A%A1%20CURRENT%20STATUS-%F0%9F%94%95%20Busy%20with%20Real%20Life-546e7a?style=for-the-badge&labelColor=161b22" alt="Current Status" />
+  <img src="https://img.shields.io/badge/%E2%9A%A1%20CURRENT%20STATUS-%F0%9F%8C%91%20Not%20Growing...%20Or%20Am%20I%3F-546e7a?style=for-the-badge&labelColor=161b22" alt="Current Status" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/%23%20TAGLINE-%E2%80%9C%20Invisible.%20Not%20inactive.%20%E2%80%9D-ffffff?style=for-the-badge&labelColor=161b22" alt="Tagline: Invisible. Not inactive." />
+  <img src="https://img.shields.io/badge/%23%20TAGLINE-%E2%80%9C%20Phantom%20doesn%27t%20announce%20its%20moves.%20%E2%80%9D-ffffff?style=for-the-badge&labelColor=161b22" alt="Tagline: Phantom doesn't announce its moves." />
 </p>
 
 <!-- Themed gradient divider with tier-specific effect -->
@@ -68,11 +68,11 @@ Primary Domains:
 </p>
 
 <p align="center">
-  <sub>🔕 <i>Busy with Real Life</i></sub>
+  <sub>🌑 <i>Not Growing... Or Am I?</i></sub>
 </p>
 
 <p align="center">
-  <sub><code>Last refresh: 4 Dec 2026, 13:35 IST</code></sub>
+  <sub><code>Last refresh: 5 Dec 2026, 02:33 IST</code></sub>
 </p>
 <!-- DYNAMIC-STATS:END -->
 
@@ -290,7 +290,7 @@ deployment          = ["Render", "Railway", "Self-Hosted VPS"]
 > 🔄 **GitHub Activity Feed:** _Recent public events from GitHub, auto-synced every ~6h via GitHub Actions._
 
 <!-- RECENT-ACTIVITY:START -->
-- `hitek-icmr-db-osint` — watch (16d ago)
+- `hitek-icmr-db-osint` — watch (17d ago)
 <!-- RECENT-ACTIVITY:END -->
 
 </details>
