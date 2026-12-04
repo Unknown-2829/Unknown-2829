@@ -40,11 +40,11 @@ Primary Domains:
 
 <!-- DYNAMIC-STATS:START -->
 <p align="center">
-  <img src="https://img.shields.io/badge/%E2%9A%A1%20CURRENT%20STATUS-%F0%9F%92%A4%20Offline%20%E2%80%94%20Taking%20a%20Break-546e7a?style=for-the-badge&labelColor=161b22" alt="Current Status" />
+  <img src="https://img.shields.io/badge/%E2%9A%A1%20CURRENT%20STATUS-%F0%9F%94%95%20Busy%20with%20Real%20Life-546e7a?style=for-the-badge&labelColor=161b22" alt="Current Status" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/%23%20TAGLINE-%E2%80%9C%20Gone%20dark.%20Back%20soon.%20%E2%80%9D-ffffff?style=for-the-badge&labelColor=161b22" alt="Tagline: Gone dark. Back soon." />
+  <img src="https://img.shields.io/badge/%23%20TAGLINE-%E2%80%9C%20Invisible.%20Not%20inactive.%20%E2%80%9D-ffffff?style=for-the-badge&labelColor=161b22" alt="Tagline: Invisible. Not inactive." />
 </p>
 
 <!-- Themed gradient divider with tier-specific effect -->
@@ -68,11 +68,11 @@ Primary Domains:
 </p>
 
 <p align="center">
-  <sub>💤 <i>Offline — Taking a Break</i></sub>
+  <sub>🔕 <i>Busy with Real Life</i></sub>
 </p>
 
 <p align="center">
-  <sub><code>Last refresh: 3 Dec 2026, 13:28 IST</code></sub>
+  <sub><code>Last refresh: 4 Dec 2026, 13:35 IST</code></sub>
 </p>
 <!-- DYNAMIC-STATS:END -->
 
@@ -290,7 +290,7 @@ deployment          = ["Render", "Railway", "Self-Hosted VPS"]
 > 🔄 **GitHub Activity Feed:** _Recent public events from GitHub, auto-synced every ~6h via GitHub Actions._
 
 <!-- RECENT-ACTIVITY:START -->
-- `hitek-icmr-db-osint` — watch (15d ago)
+- `hitek-icmr-db-osint` — watch (16d ago)
 <!-- RECENT-ACTIVITY:END -->
 
 </details>
