@@ -44,7 +44,7 @@ Primary Domains:
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/%23%20TAGLINE-%E2%80%9C%20Even%20the%20best%20go%20offline%20sometimes.%20%E2%80%9D-ffffff?style=for-the-badge&labelColor=161b22" alt="Tagline: Even the best go offline sometimes." />
+  <img src="https://img.shields.io/badge/%23%20TAGLINE-%E2%80%9C%20Gaps%20in%20the%20graph%20aren%27t%20failures.%20They%27re%20humanity.%20%E2%80%9D-ffffff?style=for-the-badge&labelColor=161b22" alt="Tagline: Gaps in the graph aren't failures. They're humanity." />
 </p>
 
 <!-- Themed gradient divider with tier-specific effect -->
@@ -72,7 +72,7 @@ Primary Domains:
 </p>
 
 <p align="center">
-  <sub><code>Last refresh: 8 Dec 2026, 07:54 IST</code></sub>
+  <sub><code>Last refresh: 9 Dec 2026, 00:23 IST</code></sub>
 </p>
 <!-- DYNAMIC-STATS:END -->
 
@@ -290,7 +290,7 @@ deployment          = ["Render", "Railway", "Self-Hosted VPS"]
 > 🔄 **GitHub Activity Feed:** _Recent public events from GitHub, auto-synced every ~6h via GitHub Actions._
 
 <!-- RECENT-ACTIVITY:START -->
-- `hitek-icmr-db-osint` — watch (20d ago)
+- `hitek-icmr-db-osint` — watch (21d ago)
 <!-- RECENT-ACTIVITY:END -->
 
 </details>
