@@ -44,7 +44,7 @@ Primary Domains:
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/%23%20TAGLINE-%E2%80%9C%20No%20distractions.%20Just%20the%20glow%20of%20the%20screen.%20%E2%80%9D-ffffff?style=for-the-badge&labelColor=161b22" alt="Tagline: No distractions. Just the glow of the screen." />
+  <img src="https://img.shields.io/badge/%23%20TAGLINE-%E2%80%9C%20Code%20is%20the%20only%20language%20that%20matters.%20%E2%80%9D-ffffff?style=for-the-badge&labelColor=161b22" alt="Tagline: Code is the only language that matters." />
 </p>
 
 <!-- Themed gradient divider with tier-specific effect -->
@@ -72,7 +72,7 @@ Primary Domains:
 </p>
 
 <p align="center">
-  <sub><code>Last refresh: 21 Dec 2026, 21:24 IST</code></sub>
+  <sub><code>Last refresh: 22 Dec 2026, 06:24 IST</code></sub>
 </p>
 <!-- DYNAMIC-STATS:END -->
 
