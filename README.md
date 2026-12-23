@@ -40,16 +40,16 @@ Primary Domains:
 
 <!-- DYNAMIC-STATS:START -->
 <p align="center">
-  <img src="https://img.shields.io/badge/%E2%9A%A1%20CURRENT%20STATUS-%F0%9F%94%A5%20On%20Fire-ff1744?style=for-the-badge&labelColor=161b22" alt="Current Status" />
+  <img src="https://img.shields.io/badge/%E2%9A%A1%20CURRENT%20STATUS-%F0%9F%8E%84%20Merry%20Christmas-00c851?style=for-the-badge&labelColor=161b22" alt="Current Status" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/%23%20TAGLINE-%E2%80%9C%20Commit.%20Push.%20Repeat.%20%E2%80%9D-ffffff?style=for-the-badge&labelColor=161b22" alt="Tagline: Commit. Push. Repeat." />
+  <img src="https://img.shields.io/badge/%23%20TAGLINE-%E2%80%9C%20Happy%20is%20a%20state%20of%20mind.%20And%20a%20git%20branch.%20%E2%80%9D-ffffff?style=for-the-badge&labelColor=161b22" alt="Tagline: Happy is a state of mind. And a git branch." />
 </p>
 
 <!-- Themed gradient divider with tier-specific effect -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=shark&color=0:0d1117,50:ff1744,100:ff5252&height=5&section=header&animation=scaleIn" width="70%" alt="" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000d00,50:00c851,100:ff1744&height=5&section=header&animation=twinkling" width="70%" alt="" />
 </p>
 
 <!-- Streak Stats - Dynamically Themed -->
@@ -64,15 +64,15 @@ Primary Domains:
 
 <!-- Themed gradient divider with tier-specific effect -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=shark&color=0:0d1117,50:ff1744,100:ff5252&height=5&section=header&animation=scaleIn" width="70%" alt="" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000d00,50:00c851,100:ff1744&height=5&section=header&animation=twinkling" width="70%" alt="" />
 </p>
 
 <p align="center">
-  <sub>🎨 <i>Stats theme updates dynamically based on current streak | Powered by GitHub Actions</i></sub>
+  <sub>🎨 <i>🎄 Merry Christmas | Powered by GitHub Actions</i></sub>
 </p>
 
 <p align="center">
-  <sub><code>Last refresh: 23 Dec 2026, 11:51 IST</code></sub>
+  <sub><code>Last refresh: 24 Dec 2026, 04:51 IST</code></sub>
 </p>
 <!-- DYNAMIC-STATS:END -->
 
