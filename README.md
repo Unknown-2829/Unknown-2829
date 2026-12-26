@@ -72,7 +72,7 @@ Primary Domains:
 </p>
 
 <p align="center">
-  <sub><code>Last refresh: 26 Dec 2026, 11:52 IST</code></sub>
+  <sub><code>Last refresh: 26 Dec 2026, 19:02 IST</code></sub>
 </p>
 <!-- DYNAMIC-STATS:END -->
 
@@ -290,7 +290,7 @@ deployment          = ["Render", "Railway", "Self-Hosted VPS"]
 > 🔄 **GitHub Activity Feed:** _Recent public events from GitHub, auto-synced every ~6h via GitHub Actions._
 
 <!-- RECENT-ACTIVITY:START -->
-- `hitek-icmr-db-osint` — watch (23h ago)
+- `hitek-icmr-db-osint` — watch (1d ago)
 <!-- RECENT-ACTIVITY:END -->
 
 </details>
