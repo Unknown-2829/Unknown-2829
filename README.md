@@ -44,7 +44,7 @@ Primary Domains:
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/%23%20TAGLINE-%E2%80%9C%20The%20counter%20resets.%20The%20coder%20doesn%27t.%20%E2%80%9D-ffffff?style=for-the-badge&labelColor=161b22" alt="Tagline: The counter resets. The coder doesn't." />
+  <img src="https://img.shields.io/badge/%23%20TAGLINE-%E2%80%9C%20Gaps%20in%20the%20graph%20aren%27t%20failures.%20They%27re%20humanity.%20%E2%80%9D-ffffff?style=for-the-badge&labelColor=161b22" alt="Tagline: Gaps in the graph aren't failures. They're humanity." />
 </p>
 
 <!-- Themed gradient divider with tier-specific effect -->
@@ -72,7 +72,7 @@ Primary Domains:
 </p>
 
 <p align="center">
-  <sub><code>Last refresh: 26 Dec 2026, 19:02 IST</code></sub>
+  <sub><code>Last refresh: 27 Dec 2026, 03:42 IST</code></sub>
 </p>
 <!-- DYNAMIC-STATS:END -->
 
