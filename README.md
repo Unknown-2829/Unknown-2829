@@ -40,16 +40,16 @@ Primary Domains:
 
 <!-- DYNAMIC-STATS:START -->
 <p align="center">
-  <img src="https://img.shields.io/badge/%E2%9A%A1%20CURRENT%20STATUS-%F0%9F%8E%86%20Happy%20New%20Year-ffd700?style=for-the-badge&labelColor=161b22" alt="Current Status" />
+  <img src="https://img.shields.io/badge/%E2%9A%A1%20CURRENT%20STATUS-%E2%98%81%EF%B8%8F%20Recharging-7c83fd?style=for-the-badge&labelColor=161b22" alt="Current Status" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/%23%20TAGLINE-%E2%80%9C%20The%20stack%20is%20decorated.%20The%20bugs%20are%20not.%20%E2%80%9D-ffffff?style=for-the-badge&labelColor=161b22" alt="Tagline: The stack is decorated. The bugs are not." />
+  <img src="https://img.shields.io/badge/%23%20TAGLINE-%E2%80%9C%20A%20cleared%20head%20ships%20cleaner%20code.%20%E2%80%9D-ffffff?style=for-the-badge&labelColor=161b22" alt="Tagline: A cleared head ships cleaner code." />
 </p>
 
 <!-- Themed gradient divider with tier-specific effect -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:0a0000,50:ffd700,100:ff6b6b&height=6&section=header&animation=blinking" width="70%" alt="" />
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:0a0a1a,50:7c83fd,100:00d2c8&height=4&section=header&animation=fadeIn" width="70%" alt="" />
 </p>
 
 <!-- Streak Stats - Dynamically Themed -->
@@ -64,15 +64,15 @@ Primary Domains:
 
 <!-- Themed gradient divider with tier-specific effect -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:0a0000,50:ffd700,100:ff6b6b&height=6&section=header&animation=blinking" width="70%" alt="" />
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:0a0a1a,50:7c83fd,100:00d2c8&height=4&section=header&animation=fadeIn" width="70%" alt="" />
 </p>
 
 <p align="center">
-  <sub>🎨 <i>🎆 Happy New Year | Powered by GitHub Actions</i></sub>
+  <sub>🎨 <i>Sunday — recharging 🔋 | Powered by GitHub Actions</i></sub>
 </p>
 
 <p align="center">
-  <sub><code>Last refresh: 2 Jan 2027, 12:23 IST</code></sub>
+  <sub><code>Last refresh: 3 Jan 2027, 00:07 IST</code></sub>
 </p>
 <!-- DYNAMIC-STATS:END -->
 
@@ -290,11 +290,11 @@ deployment          = ["Render", "Railway", "Self-Hosted VPS"]
 > 🔄 **GitHub Activity Feed:** _Recent public events from GitHub, auto-synced every ~6h via GitHub Actions._
 
 <!-- RECENT-ACTIVITY:START -->
-- `omniscient-downloader` — pushed (13h ago)
-- `omniscient-downloader` — pushed (13h ago)
-- `omniscient-downloader` — pushed (13h ago)
-- `omniscient-downloader` — delete (13h ago)
-- `omniscient-downloader` — delete (13h ago)
+- `omniscient-downloader` — pushed (1d ago)
+- `omniscient-downloader` — pushed (1d ago)
+- `omniscient-downloader` — pushed (1d ago)
+- `omniscient-downloader` — delete (1d ago)
+- `omniscient-downloader` — delete (1d ago)
 <!-- RECENT-ACTIVITY:END -->
 
 </details>
